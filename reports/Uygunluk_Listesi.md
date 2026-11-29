@@ -1,11 +1,11 @@
 # Yönerge uygunluk listesi — sadeleştirme sonrası
 
-Kod düzenlemesi 20–22.11.2026; özgün deneyler 18.11.2026. Bu tablo bağımsız
-testin tamamlandığı anlamına gelmez. CSV/JSON dosyaları artifacts/ altındadır.
+Özgün deneyler 18.11.2026, bağımsız değerlendirme 29.11.2026 tarihinde yürütüldü.
+CSV ve JSON dosyaları `artifacts/` altındadır.
 
 | Koşul | Durum / kanıt |
 |---|---|
-| Resmî eğitim arşivi, doğru bit derinliği | data.py; data_provenance.json; tür testi |
+| Resmî eğitim arşivi, doğru bit derinliği | `src/Data.py`, `data_provenance.json` |
 | Seed=29051; 10/5/15; önce doğrulama; zaman boşlukları | selected_frames.csv; deterministik seçim testi |
 | Farklı pozitif TRA kimliklerini sayma | development_references.csv; kimlik testi |
 | Baseline ve bütün geliştirme karelerinin görsel incelemesi | E01; reports/figures/development_review_1/2.png |
@@ -21,13 +21,13 @@ testin tamamlandığı anlamına gelmez. CSV/JSON dosyaları artifacts/ altında
 | Aynı sayısal kayıtlar | 19 CSV/JSON kaydı bayt düzeyinde korundu; numeric_comparison.json |
 | Sade modüller; notebook'ta kopya kaynak yok | src/ yedi iş modülü; main.ipynb bunları içe aktarır |
 | Jupyter/Colab arayüzü | Bu ortamda doğrulanmadı; hücreler Python içinde ayrı yürütüldü |
-| GitHub'a ilk ayrı kilit commit'i | BEKLİYOR; depo/makbuz yok |
-| Test gerçekleri ve test metrikleri | BEKLİYOR; kapı korunuyor |
-| Gerçek+iki tahmin zaman grafiği ve Şekil 6 | BEKLİYOR; şimdilik yalnız tahmin grafiği |
-| 6–8 içerik sayfası rapor | Sekiz içerik sayfası + kaynakça/ek; test bölümleri açıkça bekliyor |
-| Beş tablo ve altı şekil | Tablo 1–3 / Şekil 1–4 hazır; test kısımları tamamlanmış gibi sunulmaz |
+| GitHub'a ilk ayrı kilit commit'i | `3873354` GitHub API’sinde referanslar açılmadan önce doğrulandı |
+| Test gerçekleri ve test metrikleri | `test_results.csv` ve `test_metrics.csv` |
+| Gerçek ve iki tahminin zaman grafiği, test örnekleri | `figure5_temporal.png` ve `figure6_test_examples.png` |
+| 6–8 içerik sayfası rapor | `reports/pdf/Teknik_Rapor.pdf` |
+| Beş tablo ve altı şekil | Nihai PDF’de Tablo 1–5 ve Şekil 1–6 |
 | Veri ve gömülü görüntüler GitHub'a gitmesin | .gitignore; çıktı temizleme; uzak commit paylaşım kontrolü |
-| Ayrı ikinci test commit'i | BEKLİYOR; testten sonra |
+| Ayrı ikinci test commit'i | Test sonuçları ve erişim kaydı kilit commit’inden sonraki commit’te |
 | STIX'e kendiliğinden yükleme | Yapılmadı |
 
 İsteğe bağlı olup eklenmeyenler: geometrik dönüşüm, histogram matching,

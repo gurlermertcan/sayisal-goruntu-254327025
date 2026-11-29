@@ -17,8 +17,9 @@ Derin öğrenme yok. Bu çalışma kod düzenlemesidir; yeni bir kör deney değ
 7. **Doğrulama:** E10/E12/E26 aynı beş karede. MAE önce; sonra RMSE/süre/karmaşıklık.
 8. **Kilit:** Eski 15 test tahminini ve kilit kaydını korurum. GitHub commit'i
    doğrulanmadan test gerçeklerini açmam.
-9. **Sonraki aşama:** MAE, RMSE, bias=tahmin−gerçek ve exact accuracy. Üç test
-   bloğunu ayrı eksenlerde gösteririm; uzak blokları bağlamam.
+9. **Bağımsız test:** Başlangıç yönteminin MAE’si 5,33, E10’un MAE’si 4,40 hücreydi.
+   Başlangıç yöntemi ortalama 4,27 eksik, E10 ise 4,00 fazla saydı. Tam isabet
+   2/15’ten 1/15’e düştü. Üç test bloğunu ayrı eksenlerde gösterdim.
 
 | Aday | Doğrulama MAE | RMSE | Özgün ortalama süre |
 |---|---:|---:|---:|
@@ -44,7 +45,8 @@ istatistiksel bağımsızlık sağlamaz.
 
 **Refaktör:** 325 görüntü–yöntem çalıştırmasındaki 1.625 ara dizi eskiyle
 karşılaştırıldı. Maskeler, etiketler ve sayılar değişmedi. Önceki kilit ve
-sayısal dosyalar korundu. Test referansları bu aşamada açılmadı; GitHub adımı bekliyor.
+sayısal dosyalar korundu. Test referansları daha sonra, GitHub’daki `3873354`
+commit’i doğrulanınca açıldı.
 
 Hazırlıkta yapay zekâ desteği kullanıldı. Yapılmamış kişisel katkı iddia etmem;
 kendi anlayabildiğim işlemleri, incelediğim kodu ve gerçek kontrolleri anlatırım.

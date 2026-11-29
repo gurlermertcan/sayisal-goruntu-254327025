@@ -214,7 +214,9 @@ class ReportGenerator:
         if completed:
             test = self._data.read_csv(artifacts_dir / 'test_results.csv')
             summaries = self._data.read_csv(artifacts_dir / 'test_metrics.csv')
-            paragraph('Test referansları, GitHub kilit kaydı doğrulandıktan sonra ilk kez açıldı. Tahminler önceden kilitlenen CSV’den alındı; sonuçlara göre değiştirilmedi.')
+            audit = self._data.read_json(artifacts_dir / 'test_evaluation_audit.json')
+            lock_commit = audit['verified_lock_commit'][:7]
+            paragraph(f'Test referansları, GitHub’daki {lock_commit} kilit commit’i doğrulandıktan sonra ilk kez açıldı. Tahminler önceden kilitlenen CSV’den alındı.')
             testrows = [[r['frame'], r['block'], r['reference'], r['baseline_prediction'], r['final_prediction'], r['baseline_absolute_error'], r['final_absolute_error']] for r in test]
         else:
             predictions = self._data.read_csv(artifacts_dir / 'test_predictions_locked.csv')
@@ -232,7 +234,7 @@ class ReportGenerator:
             bm = next((r for r in summaries if r['method'] == 'baseline'))
             fm = next((r for r in summaries if r['method'] == 'final'))
             difference = float(fm['mae']) - float(bm['mae'])
-            paragraph(f"Tablo 5’te baseline MAE={float(bm['mae']):.3f}, nihai MAE={float(fm['mae']):.3f}; fark nihai−baseline={difference:+.3f}. Negatif fark hata azalması, pozitif fark hata artışıdır. Sonuç hangi yönde olursa olsun kilitli yöntem korunur. Zamanlar disk okuma ve çizim hariçtir.", SMALL)
+            paragraph(f"Tablo 5’te MAE farkı (nihai − baseline) {difference:+.3f} hücredir. Bias işareti, sayımın hangi yönde saptığını gösterir. Tam isabet oranları {100 * float(bm['exact_accuracy']):.1f}% ve {100 * float(fm['exact_accuracy']):.1f}%’dir. Süreler disk okuma ve çizim hariç ölçüldü.", SMALL)
         else:
             paragraph('Tablo 5’te süre tahmin aşamasında ölçülebildiği için mevcuttur. Diğer test metrikleri referans açılana kadar boş bırakılmıştır. Nihai yöntemin baseline’dan testte daha iyi olduğu henüz söylenemez. Zamanlar aynı ölçüm prosedürüyle, disk okuma ve çizim hariç hesaplandı.', SMALL)
         newpage()
@@ -250,7 +252,7 @@ class ReportGenerator:
         heading('7. Tartışma ve sonuç')
         paragraph('Gerçek 28 kontrollü deney; yoğunluk, filtre, eşik ve morfoloji kararlarının etkisini ayrı ayrı gösterdi. Stretching, özgün baseline’a göre daha düşük hata verdi; global histogram eşitleme arka plan parçalarını artırdı. Keskinleştirme global eşik ailesinde en iyi geliştirme sonucunu verdi. Watershed bazı birleşik bölgelerde sayımı iyileştirdi; fakat doğrulamada daha basit E10 seçildi. Bu karar, kullanılan yöntem sayısını artırmanın tek başına başarı getirmediğini gösterir.')
         paragraph('En önemli sınırlama hata iptalidir: kaybolan silik hücreler ile fazla sayılan parçalar birbirini dengeleyebilir. t015’te doğru toplam sayı, doğru hücre tespitlerinin kanıtı değildir. TRA merkezinin arka plana düşmesi de tek başına kaçırılmış hücreyi kanıtlamaz; hücre içi koyu delikler bu tanısal testi etkiler. Gürültü, yoğunluk heterojenliği ve parlak hücre iç dokusu temel hata kaynaklarıdır.')
-        paragraph('Örneklem 10 geliştirme ve 5 doğrulama karesiyle küçüktür; aynı sekanstaki kareler korelasyon taşır. Beş karelik aralık tam istatistiksel bağımsızlık sağlamaz. ' + ('02 sekansında ölçülen performans yalnız bu 15 seçili kareye aittir; başka mikroskopi verilerine genellenemez.' if completed else '02 sekansına genelleme, bağımsız test açılana kadar belirsizdir.') + ' Geometrik dönüşümler, histogram matching, K-means ve bireysel takip isteğe bağlı olduğu için kullanılmadı. Yapay zekâ desteği README’de açıklandı; yapılmamış kişisel katkı iddia edilmedi.', SMALL)
+        paragraph('Örneklem 10 geliştirme ve 5 doğrulama karesiyle küçüktür; aynı sekanstaki kareler korelasyon taşır. Beş karelik aralık tam istatistiksel bağımsızlık sağlamaz. ' + ('02 sekansında ölçülen performans bu 15 seçili kareye aittir.' if completed else '02 sekansına genelleme, bağımsız test açılana kadar belirsizdir.') + ' Hazırlıkta yapay zekâ desteği kullanıldı.', SMALL)
         newpage()
         heading('8. Kaynakça — sayfa sınırı dışında')
         for text in ['[1] Cell Tracking Challenge. 2D+Time Datasets; Fluo-N2DH-GOWT1 eğitim arşivi. https://celltrackingchallenge.net/2d-datasets/ ; https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DH-GOWT1.zip (erişim: 18.11.2026).', '[2] Maška ve ark. (2014). A benchmark for comparison of cell tracking algorithms. Bioinformatics 30(11), 1609–1617. doi:10.1093/bioinformatics/btu080. Veri seti bağlamı; bu çalışmada challenge SEG/TRA başarı skoru kullanılmadı.', '[3] YZM507 ders kaynakları. Lect02: Intensity Transformation and Contrast Stretching; Lect03: Geometric Transformations; Lect04: Spatial Filtering Smoothing and Sharpening; 7. hafta morfoloji ders notları. Kullanıcının sağladığı yerel ders arşivi.', '[4] scikit-image belgeleri. Watershed segmentation. https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_watershed.html ; feature.peak_local_max ve segmentation.watershed API belgeleri (erişim: 18.11.2026).', '[5] OpenCV belgeleri. Image filtering ve morphological transformations. https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html (erişim: 18.11.2026).', '[6] Otsu, N. (1979). A Threshold Selection Method from Gray-Level Histograms. IEEE Transactions on Systems, Man, and Cybernetics, 9(1), 62–66. doi:10.1109/TSMC.1979.4310076.']:
