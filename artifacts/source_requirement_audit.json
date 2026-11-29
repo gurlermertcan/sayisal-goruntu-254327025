@@ -1,0 +1,19 @@
+{
+  "source_path": "C:\\Users\\90553\\Downloads\\Goruntu_Isleme_Yuksek_Lisans_Midterm_Odevi.docx",
+  "sha256": "a145241b24e306f6165005fef7c61778091dde45cfcfb3499df55cc945d961b0",
+  "bytes": 51294,
+  "all_21_sections_read": true,
+  "course_sources": [
+    "Lect02 Intensity Transformation and Contrast Stretching",
+    "Lect03 Geometric Transformations",
+    "Lect04 Spatial Filtering Smoothing and Sharpening",
+    "YZM507_Hafta_07.md"
+  ],
+  "optional_not_used": [
+    "geometric transforms",
+    "histogram matching",
+    "individual cell tracking"
+  ],
+  "actual_working_directory": "C:\\Users\\90553\\Documents\\Codex\\2026-11-18\\new-chat-3\\Goruntu_Isleme_Midterm",
+  "requested_directory_write": "Access denied; existing files not overwritten"
+}

@@ -1,0 +1,6 @@
+{
+  "method": "Sequential Python exec of actual notebook code cells; not a Jupyter kernel",
+  "limitation": "Jupyter kernel startup blocked at local socketpair in sandbox",
+  "code_cells_executed": 18,
+  "test_references_opened": false
+}

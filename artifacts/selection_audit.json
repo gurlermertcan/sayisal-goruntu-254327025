@@ -1,0 +1,8 @@
+{
+  "seed": 29051,
+  "development_attempt": 1,
+  "test_attempt": 3,
+  "rule": "abs(dev-val)>=6; next_start-prev_end>=6",
+  "validation_first": true,
+  "numpy_version": "2.2.6"
+}

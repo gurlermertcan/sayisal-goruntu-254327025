@@ -1,0 +1,24 @@
+{
+  "phase": "pre_test_locked_awaiting_github",
+  "experiments": 28,
+  "development_images": 10,
+  "validation_images": 5,
+  "test_predictions": 15,
+  "candidates": [
+    "E10",
+    "E12",
+    "E26"
+  ],
+  "selected": "E10",
+  "validation_mae": 2.2,
+  "validation_rmse": 2.792848008753788,
+  "test_reference_content_read": false,
+  "github_upload_completed": false,
+  "jupyter_kernel_verified": false,
+  "notebook_cells_verified_inprocess": 18,
+  "pdf_content_pages": 8,
+  "pdf_reference_appendix_pages": 1,
+  "requested_directory_write": "denied; files saved in actual_working_directory",
+  "actual_working_directory": "C:\\Users\\90553\\Documents\\Codex\\2026-11-18\\new-chat-3\\Goruntu_Isleme_Midterm",
+  "no_original_images_or_masks_in_delivery_zip": true
+}

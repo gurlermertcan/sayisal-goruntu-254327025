@@ -1,0 +1,7 @@
+{
+  "cases": 325,
+  "arrays": 1625,
+  "identical": true,
+  "method": "dtype, shape and exact array bytes hashed with SHA-256",
+  "test_reference_content_read": false
+}

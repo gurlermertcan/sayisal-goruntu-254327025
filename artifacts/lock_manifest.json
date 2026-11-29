@@ -1,0 +1,31 @@
+{
+  "state": "awaiting_github_push",
+  "seed": 29051,
+  "revision": "Removed code comments and docstrings before independent evaluation",
+  "created_at": "2026-11-29T18:51:50.661014+00:00",
+  "original_lock_sha256": "4941e9ff3074cc0f79075ebce76629647194c03ff7d4240ba117d22861a29323",
+  "test_reference_content_read": false,
+  "sha256": {
+    "main.ipynb": "e029e4a6a7d7b01df47bc5f65fc9fdc571565af2034c20a96480ba6598034a75",
+    "requirements.txt": "977a34c47b3ecf6ebdbf161f5f6ec300315a7f2ebfea02b5eae088fb1ab5a961",
+    "artifacts/refactor/original_lock_manifest.json": "4941e9ff3074cc0f79075ebce76629647194c03ff7d4240ba117d22861a29323",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/Data.py": "5f16638c99e1d914cf41ee9160e90342a23cdeacf40104fc6a7370b39af1ae36",
+    "src/Evaluation.py": "84ea5c687440636089bfa2e0bb8dc0b11d65c23a3db63aae7b187e9f6b5af36e",
+    "src/Experiments.py": "22b5249e8f7e135ac76876288a40ac03f9472998855b0f5413a60a841ac65bc4",
+    "src/Morphology.py": "56d4940ab1e2c0b5c64ae77a3801514b6c51ca1ca46b29cb17b560df56f61008",
+    "src/Preprocessing.py": "8f2bbc9ec40169c80e7bd5c6933641b89c1f3f779df35846e1b053f68a94e853",
+    "src/Segmentation.py": "295844cc556845a5e37016fc2c4f5ac111cb45c2e5cfbe718c60a89ca7d0ea90",
+    "src/Visualization.py": "8b18abda92b449baea76f6f3f2eb5420b7c6ab63d6fe732a481e730dc16ae580",
+    "artifacts/selected_frames.csv": "c47219be6d58d8648b43f51ef1feec3b59dff840153e21ddac3dc84fe44b4127",
+    "artifacts/experiments.csv": "ad342e5d916e99dfb1ea1dd619fadcb67de6d6129712b7d796cff0fecff76cc8",
+    "artifacts/experiment_configs.json": "4bc6959c1ae8689b1f8bb3193d5cf62cc30f3fdb1d9f23ea4a7e0ef10c98d5ca",
+    "artifacts/validation_results.csv": "eff2265c8e510bcdc97ac4b66c7ce5ea9caf4283fe192810aeff02a0db69812f",
+    "artifacts/final_pipeline.json": "0b880a75f97838617e1da49310c59e21df36815827412e77d5322b33be44e17e",
+    "artifacts/test_predictions_locked.csv": "d7af839266dfc0d252b9020139f36f5ea7d800d12b0be3b31f243b1eb1d63e9a"
+  },
+  "supersedes": {
+    "commit": "d9b9574c5a8398557770b8a5d34ee07e1ddd84a1",
+    "manifest_sha256": "adc894bdb872b77954c5289b6cf25057388ce1118018bd97cf904ad677f229df"
+  }
+}

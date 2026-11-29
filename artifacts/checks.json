@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "frame_selection": true,
+  "uint16_preserved": true,
+  "unique_label_count": true,
+  "metric_arithmetic": true,
+  "missing_github_receipt_blocks_test": true,
+  "tampering_detected": true,
+  "test_references_not_extracted": true,
+  "development_metric_consistency": true,
+  "notebook_canonical_outputs_empty": true,
+  "locked_files": 13
+}

@@ -1,0 +1,20 @@
+{
+  "state": "awaiting_github_push",
+  "sha256": {
+    "analysis.py": "4fbaba085622c74269eae90cdfea81086e2e529162a18944f428b4668050d8fe",
+    "prepare_data.py": "36c4ff83750a57c3f457f819b8e7b51e78c44d779331d5783ffec6833b8c0683",
+    "evaluate_test.py": "f9ded7c39f960dd38cfcfce3fb303de39e242d760dc3e5304e8d19606cfb5b2f",
+    "github_gate.py": "8dc936a567bf56fb33e270a1b292062aee87a4225d32410b1267986ccda9509a",
+    "build_notebook.py": "8172afad044e14c6b9aafe2470f0e15936908a68c2af7a101b051ed59f99fdc1",
+    "main.ipynb": "df13e402a1a126ad70689d6a000d057133ab5d76aa6f5b8dc48f5ffccd566017",
+    "requirements.txt": "4f6de366e2c41c9206c998439afe4156feed5af456711e8afc97659cf12735a7",
+    "selected_frames.csv": "c47219be6d58d8648b43f51ef1feec3b59dff840153e21ddac3dc84fe44b4127",
+    "experiments.csv": "ad342e5d916e99dfb1ea1dd619fadcb67de6d6129712b7d796cff0fecff76cc8",
+    "experiment_configs.json": "4bc6959c1ae8689b1f8bb3193d5cf62cc30f3fdb1d9f23ea4a7e0ef10c98d5ca",
+    "validation_results.csv": "eff2265c8e510bcdc97ac4b66c7ce5ea9caf4283fe192810aeff02a0db69812f",
+    "final_pipeline.json": "0b880a75f97838617e1da49310c59e21df36815827412e77d5322b33be44e17e",
+    "test_predictions_locked.csv": "d7af839266dfc0d252b9020139f36f5ea7d800d12b0be3b31f243b1eb1d63e9a"
+  },
+  "test_reference_content_read": false,
+  "seed": 29051
+}

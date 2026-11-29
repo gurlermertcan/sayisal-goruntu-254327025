@@ -1,0 +1,25 @@
+{
+  "files": [
+    "checks.json",
+    "data_provenance.json",
+    "development_diagnostics.csv",
+    "development_per_frame.csv",
+    "development_references.csv",
+    "environment.json",
+    "experiments.csv",
+    "experiment_configs.json",
+    "final_pipeline.json",
+    "image_statistics.csv",
+    "lock_manifest.json",
+    "notebook_verification.json",
+    "PROJECT_STATUS.json",
+    "selected_frames.csv",
+    "selection_audit.json",
+    "source_requirement_audit.json",
+    "test_predictions_locked.csv",
+    "validation_per_frame.csv",
+    "validation_results.csv"
+  ],
+  "byte_identical": true,
+  "original_times_preserved": true
+}

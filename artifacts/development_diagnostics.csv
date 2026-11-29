@@ -1,0 +1,11 @@
+filename,reference,prediction,reference_centers_on_background,shared_positive_center_labels,note
+t014.tif,23,20,16,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t015.tif,23,23,18,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t040.tif,24,23,19,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t046.tif,24,20,15,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t066.tif,21,18,14,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t069.tif,21,18,13,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t071.tif,21,18,11,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t086.tif,21,17,12,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t087.tif,21,18,12,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
+t091.tif,20,19,13,0,"Tanısal merkez kontrolü; koyu hücre içi delikler etkiler. Kaçırılan hücre, IoU veya Dice ölçümü değildir."
